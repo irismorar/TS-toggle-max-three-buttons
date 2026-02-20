@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-size: 3rem;
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+button {
+  width: 12rem;
+  height: 12rem;
+  font-size: 7rem;
+  border-radius: 20px;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+button:hover {
+  opacity: .75;
+}
